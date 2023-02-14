@@ -1,10 +1,3 @@
-1
-1
-1
-
-
-
-
 # Node2D
 ## 링크
  - https://docs.godotengine.org/en/stable/classes/class_node2d.html#class-node2d-property-transform
