@@ -33,7 +33,7 @@
  - MultiplayerAPI multiplayer : 이 노드와 연결된 MultiplayerAPI 인스턴스입니다. custom_multiplayer 또는 기본 SceneTree(트리내부의 경우) 입니다. 
  - String name : 노드의 이름입니다. 이 이름은 형제(동일한 부모의 다른 자식노드)간에 고유합니다. 기존 이름으로 설정하면 노드 이름이 자동으로 변경됩니다. (set_name(value), get_name() )
    참고 : 자동 생성된 이름에는 add_child()를 사용할 때 고유한 이름을 위해 예약된 @문자가 포함될 수 있습니다. 이름을 수동으로 설정하면 @가 제거됩니다. 
- - Node owenr : 노드의 소유자. 노드는 다른 노드를 소유자로 가질 수 있습니다.(트리에서 오름차순으로 유효한 부모, 조부모인 경우). 노드를 저장할때(PackedScene 사용) 노드가 소유한 모든 모든 노드들이 함께 저장됩니다. 이를 통해 인스턴싱 및 서브인스턴싱을 통해 복잡한 SceneTree를 생성할 수 있습니다. (set_owner(value), get_owner())
+ - Node owner : 노드의 소유자. 노드는 다른 노드를 소유자로 가질 수 있습니다.(트리에서 오름차순으로 유효한 부모, 조부모인 경우). 노드를 저장할때(PackedScene 사용) 노드가 소유한 모든 모든 노드들이 함께 저장됩니다. 이를 통해 인스턴싱 및 서브인스턴싱을 통해 복잡한 SceneTree를 생성할 수 있습니다. (set_owner(value), get_owner())
    참고 : 자식을 PackedScene에 유지하려면 add_child()를 호출하는 것 외에도 owner를 설정해야 합니다. 이는 일반적으로 Tool 스크립트 및 에디터 플러그인과 관련이 있습니다. 
    owner를 설정하지 않고 add_child() 를 호출하면 새로 추가된 Node는 2D/3D 뷰에서는 보이지만 Scenetree에서는 보이지 않습니다.
  - PauseMode pause_mode : 일시정지모드. SceneTree 가 일시중지된 경우 노드가 작동하는 방식입니다. (기본값 0, set_pause_mode(value), get_pause_mode() )
