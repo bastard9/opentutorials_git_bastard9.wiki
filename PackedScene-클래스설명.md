@@ -51,4 +51,4 @@ PackedScene
    루트 노드에서 Node.NOTIFICATION_INSTANCED 알림을 트리거합니다. 
  - Error pack( Node path ) : Pack 은 주어진 노드가 소유하지 서브노드를 무시합니다. Node.owner를 참조하십시오. 
 
-* test
+> * test
