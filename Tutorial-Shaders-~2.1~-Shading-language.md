@@ -1,4 +1,4 @@
-Tutorial Shaders ~2~ shading reference
+Tutorial Shaders ~2~ shading reference Shading language
 # 링크 
  - https://docs.godotengine.org/en/3.5/tutorials/shaders/shader_reference/index.html
 
